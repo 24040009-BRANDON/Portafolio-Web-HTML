@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad 1 - Portafolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div id="navbar-container"></div>
+
+<div class="breadcrumb-section py-2" style="background-color: #f4f7f6; border-bottom: 1px solid #e1e4e8;">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="../index.html" style="color: var(--teal-primary); text-decoration: none; font-weight: 500;">
+                        <i class="bi bi-house-door-fill me-1"></i>Inicio
+                    </a>
+                </li>
+                <li class="breadcrumb-item active text-muted" aria-current="page">Unidad 1</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<section class="unit-header unit-1-header position-relative" style="padding-top: 4rem; padding-bottom: 4rem;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7 z-index-2">
+                <div class="badge-custom mb-3 bg-teal-lighter text-dark-green fw-bold">
+                    <i class="bi bi-lightbulb-fill me-2"></i> Unidad 01
+                </div>
+                <h1 class="display-4 fw-bold text-white mb-3">
+                    Introducción al Desarrollo Web Orientado a Servicios
+                </h1>
+                <p class="lead text-white-50 mb-0" style="max-width: 90%;">
+                    Fundamentos de arquitectura SOA, servicios web y conceptos iniciales de APIs para comprender la interoperabilidad moderna.
+                </p>
+                </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-white">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+
+<section class="research-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 d-none d-lg-block">
+                <div class="table-of-contents sticky-top" style="top: 100px;">
+                    <h6 class="fw-bold mb-3"><i class="bi bi-list-ul me-2"></i> Índice</h6>
+                    <nav class="nav flex-column">
+                        <a class="nav-link" href="#paradigma">1. Paradigma y Nube</a>
+                        <a class="nav-link" href="#mashup">2. Mashups (Híbridas)</a>
+                        <a class="nav-link" href="#soa">3. Arquitectura SOA</a>
+                        <a class="nav-link" href="#principios">4. Principios de Diseño</a>
+                        <a class="nav-link" href="#estandares">5. Estándares Web</a>
+                        <a class="nav-link" href="#proyectos">6. Proyectos Prácticos</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <div class="research-content">
+                    
+                    <div id="paradigma" class="content-block">
+                        <h2 class="fw-bold mb-4"><i class="bi bi-cloud-check me-2 text-teal"></i> Paradigma de Servicios</h2>
+                        <p class="lead">El desarrollo orientado a servicios descompone aplicaciones monolíticas en unidades funcionales distribuidas, permitiendo mayor escalabilidad y flexibilidad.</p>
+                        
+                        <h4 class="mt-4 mb-3 text-dark-green">Computación en la Nube (Cloud Computing)</h4>
+                        <p>Se clasifica en tres modelos de servicio principales, conocidos como la "Pila de la Nube":</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/Cloud-Stack.png" class="img-fluid position-relative z-index-1 animate-float" alt="Pirámide de servicios en la nube">        
+                            <small class="text-muted d-block mt-2">Figura 1: Pirámide de servicios en la nube.</small>
+                        </div>
+                        
+                        <div class="row g-3 mt-2">
+                            <div class="col-md-4">
+                                <div class="p-3 border rounded bg-light h-100">
+                                    <strong class="text-primary d-block mb-2">IaaS</strong>
+                                    <span class="small text-muted">Infraestructura como Servicio. Tú gestionas el sistema operativo (ej. AWS EC2).</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-3 border rounded bg-light h-100">
+                                    <strong class="text-success d-block mb-2">PaaS</strong>
+                                    <span class="small text-muted">Plataforma como Servicio. Solo gestionas tu código y datos (ej. Heroku).</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-3 border rounded bg-light h-100">
+                                    <strong class="text-warning d-block mb-2">SaaS</strong>
+                                    <span class="small text-muted">Software como Servicio. Aplicaciones finales listas para usar (ej. Gmail).</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+
+                    <div id="mashup" class="content-block">
+                        <h2 class="fw-bold mb-4"><i class="bi bi-layers me-2 text-teal"></i> Aplicaciones Híbridas (Mashups)</h2>
+                        <p>Un <strong>Mashup</strong> es una aplicación web que utiliza contenido de más de una fuente para crear un servicio nuevo y completo, integrando datos mediante APIs públicas.</p>
+                        
+                        <div class="row align-items-center mt-4">
+                            <div class="col-md-5">
+                                <img src="../assets/img/how_an_api_works.png" class="img-fluid position-relative z-index-1 animate-float" alt="Pirámide de servicios en la nube">        
+                            </div>
+                            <div class="col-md-7">
+                                <ul class="custom-list mt-3 mt-md-0">
+                                    <li><strong>Proveedor de Contenido:</strong> La fuente de los datos (ej. Google Maps API).</li>
+                                    <li><strong>Sitio Mashup:</strong> La aplicación que mezcla los datos lógicamente.</li>
+                                    <li><strong>Cliente:</strong> El navegador web donde se visualiza el resultado integrado.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <div id="soa" class="content-block">
+                        <h2 class="fw-bold mb-4"><i class="bi bi-diagram-3 me-2 text-teal"></i> Arquitectura SOA</h2>
+                        <p>La <strong>Arquitectura Orientada a Servicios (SOA)</strong> es un estilo arquitectónico para construir sistemas de software basados en la interacción de servicios débilmente acoplados.</p>
+                        
+                        <div class="text-center my-4">
+                            <img src="../assets/img/patronSOA.png" class="img-fluid position-relative z-index-1 animate-float" alt="Pirámide de servicios en la nube">        
+                        </div>
+                    </div>
+                    <br>
+                    <div id="principios" class="content-block">
+                        <h2 class="fw-bold mb-4"><i class="bi bi-list-check me-2 text-teal"></i> Principios de Diseño SOA</h2>
+                        <p class="mb-4">Según Thomas Erl, existen 4 principios fundamentales que deben regir el diseño de cualquier servicio:</p>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="principle-card h-100">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <i class="bi bi-file-earmark-text text-teal fs-4 me-2"></i>
+                                        <h6 class="fw-bold mb-0">Contrato Estandarizado</h6>
+                                    </div>
+                                    <p class="small text-muted mb-0">Descripción formal (WSDL) de las capacidades del servicio.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="principle-card h-100">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <i class="bi bi-puzzle text-teal fs-4 me-2"></i>
+                                        <h6 class="fw-bold mb-0">Bajo Acoplamiento</h6>
+                                    </div>
+                                    <p class="small text-muted mb-0">Independencia entre servicios para facilitar mantenimiento.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="principle-card h-100">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <i class="bi bi-box text-teal fs-4 me-2"></i>
+                                        <h6 class="fw-bold mb-0">Abstracción</h6>
+                                    </div>
+                                    <p class="small text-muted mb-0">La lógica interna se oculta (Caja negra).</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="principle-card h-100">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <i class="bi bi-arrow-repeat text-teal fs-4 me-2"></i>
+                                        <h6 class="fw-bold mb-0">Reutilización</h6>
+                                    </div>
+                                    <p class="small text-muted mb-0">Lógica agnóstica para uso en múltiples contextos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br>
+                    <br>
+                    <div id="estandares" class="content-block">
+                        <h2 class="fw-bold mb-4"><i class="bi bi-globe me-2 text-teal"></i> Estándares y Protocolos</h2>
+                        <p>La interoperabilidad en SOA se logra mediante una pila de protocolos estándar:</p>
+                        
+                        <div class="table-responsive mt-4">
+                            <table class="table table-hover border align-middle">
+                                <thead class="bg-dark-green text-white">
+                                    <tr>
+                                        <th style="width: 15%">Estándar</th>
+                                        <th>Descripción</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="fw-bold text-teal">XML</td>
+                                        <td><small>eXtensible Markup Language.</small> Formato base para estructurar datos.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold text-teal">SOAP</td>
+                                        <td><small>Simple Object Access Protocol.</small> Protocolo estricto para mensajería segura.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold text-teal">WSDL</td>
+                                        <td><small>Web Services Description Language.</small> El "contrato" XML del servicio.</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold text-teal">REST</td>
+                                        <td><small>Representational State Transfer.</small> Estilo arquitectónico ligero basado en HTTP y JSON.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-flip">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+
+<section class="projects-section">
+    <div class="container" id="proyectos">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold mb-3">Proyectos Prácticos</h2>
+            <p class="text-muted">Evidencias de implementación</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="coming-soon-card">
+                    <div class="coming-soon-icon"><i class="bi bi-hourglass-split"></i></div>
+                    <h3 class="fw-bold mb-3">Proyectos en Desarrollo</h3>
+                    <p class="text-muted mb-4">Los proyectos prácticos de esta unidad están en fase de desarrollo.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer-container"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="../assets/js/layout.js"></script>
+<script>
+    renderLayout('../', 'unidad1'); 
+</script>
+
+</body>
+</html>

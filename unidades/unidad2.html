@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad 2: Servicios Externos - Portafolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div id="navbar-container"></div>
+
+<div class="breadcrumb-section py-2" style="background-color: #f4f7f6; border-bottom: 1px solid #e1e4e8;">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="../index.html" style="color: var(--teal-primary); text-decoration: none; font-weight: 500;">
+                        <i class="bi bi-house-door-fill me-1"></i>Inicio
+                    </a>
+                </li>
+                <li class="breadcrumb-item active text-muted" aria-current="page">Unidad 2</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<section class="unit-header unit-1-header position-relative" style="padding-top: 5rem; padding-bottom: 5rem;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 z-index-2">
+                <div class="badge-custom mb-3 bg-teal-lighter text-dark-green fw-bold">
+                    <i class="bi bi-gear-wide-connected me-2"></i> Unidad 2
+                </div>
+                <h1 class="display-3 fw-bold text-white mb-3">
+                    Implementación de APIs
+                </h1>
+                <p class="lead text-white-50 mb-0" style="font-size: 1.25rem;">
+                    Una investigación sobre los pilares que sostienen el ecosistema digital actual: ubicación, interconexión social, gestión de datos y consumo de medios.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-white">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+
+<section class="research-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 d-none d-lg-block">
+                <div class="table-of-contents sticky-top" style="top: 100px;">
+                    <h6 class="fw-bold mb-3 text-uppercase small tracking-wider">Investigación de Temas</h6>
+                    <nav class="nav flex-column border-start border-2">
+                        <a class="nav-link" href="#geolocalizacion">Geolocalización</a>
+                        <a class="nav-link" href="#redes-sociales">Redes Sociales</a>
+                        <a class="nav-link" href="#bases-datos">Bases de Datos</a>
+                        <a class="nav-link" href="#plataformas-online">Plataformas On-Line</a>
+                        <a class="nav-link" href="#streaming">Sistemas de Streaming</a>
+                        <a class="nav-link" href="#proyectos-practicos">Proyectos Prácticos</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="col-lg-9 ps-lg-5">
+                
+                <div id="geolocalizacion" class="mb-5 pb-4">
+                    <h2 class="fw-bold text-dark-green mb-4 border-bottom pb-2">1. Geolocalización: El Mundo en Coordenadas</h2>
+                    <p>La geolocalización es la técnica que permite identificar la ubicación geográfica de un dispositivo conectado a internet en tiempo real. Para un desarrollador de software, esto se traduce en la obtención de dos valores fundamentales: <strong>Latitud</strong> y <strong>Longitud</strong>.</p>
+                    
+                    <div class="text-center my-4">
+                        <img src="../assets/img/geolocalizacion.png" class="img-fluid position-relative z-index-1 animate-float" alt="Imagen representativa de geolocalización" style="max-width: 400px;">        
+                        <small class="text-muted d-block mt-2">Figura 1. Ilustración sobre la geolocalización</small>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">¿Cómo se obtiene esta información?</h5>
+                    <ul>
+                        <li><strong>Sistemas GNSS (GPS, GLONASS):</strong> Es el método más preciso (margen de 5-10 metros). El dispositivo recibe señales de satélites para triangular su posición.</li>
+                        <li><strong>Triangulación de Celdas Móviles:</strong> Se estima la posición basándose en la fuerza de la señal de las antenas de telefonía cercanas.</li>
+                        <li><strong>Redes Wi-Fi:</strong> Se consulta una base de datos de puntos de acceso Wi-Fi conocidos para ubicar el dispositivo.</li>
+                    </ul>
+
+                    <div class="bg-light p-4 rounded-4 my-4">
+                        <h6 class="fw-bold"><i class="bi bi-lightbulb-fill text-warning me-2"></i>Aplicación Técnica: APIs de Mapas</h6>
+                        <p class="mb-0 small text-muted">A través de APIs como <strong>Google Maps Platform</strong> o <strong>Mapbox</strong>, los desarrolladores pueden calcular rutas (Routing), realizar geocodificación inversa (convertir coordenadas a direcciones físicas) y establecer perímetros virtuales (Geofencing) que disparan alertas cuando un usuario entra o sale de una zona.</p>
+                    </div>
+                </div>
+
+                <div id="redes-sociales" class="mb-5 pb-4">
+                    <h2 class="fw-bold text-dark-green mb-4 border-bottom pb-2">2. Integración de Redes Sociales</h2>
+                    <p>Más allá de ser plataformas de entretenimiento, las redes sociales funcionan como proveedores de identidad y canales de datos masivos. La integración en el desarrollo web se divide en tres niveles:</p>
+                    
+                    <div class="text-center my-4">
+                        <img src="../assets/img/redesSociales.png" class="img-fluid position-relative z-index-1 animate-float" alt="Las redes sociales" style="max-width: 300px;">
+                        <small class="text-muted d-block mt-2">Figura 2. Ecosistema de las redes sociales</small>
+                    </div>
+
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm bg-teal-lighter">
+                                <div class="card-body">
+                                    <h6 class="fw-bold">Autenticación (OAuth 2.0)</h6>
+                                    <p class="small">Permite que el usuario inicie sesión con su cuenta existente (Facebook, Google). Esto reduce la fricción en el registro y aumenta la seguridad del sitio.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body border">
+                                    <h6 class="fw-bold">Social Graph APIs</h6>
+                                    <p class="small">Permite leer datos permitidos del perfil del usuario, como su lista de intereses o amigos, para personalizar la experiencia dentro de nuestra web.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-4">El reto principal aquí es la <strong>Privacidad de Datos</strong>. Como desarrolladores, debemos cumplir con normativas como el RGPD al manejar tokens de acceso que nos dan permiso para actuar en nombre del usuario.</p>
+                </div>
+
+                <div id="bases-datos" class="mb-5 pb-4">
+                    <h2 class="fw-bold text-dark-green mb-4 border-bottom pb-2">3. Bases de Datos: El Corazón de la Información</h2>
+                    <p>Una base de datos es un contenedor lógico de información organizada. En el desarrollo moderno, hemos pasado de servidores locales a <strong>Bases de Datos en la Nube (Cloud Databases)</strong>.</p>
+                    
+                    <div class="text-center my-4">
+                        <img src="../assets/img/SQLyNoSQL.png" class="img-fluid position-relative z-index-1 animate-float" alt="Imagen representativa de bases de datos SQL y NoSQL" style="max-width: 400px;">        
+                        <small class="text-muted d-block mt-2">Figura 3. Comparativa entre bases de datos SQL y NoSQL</small>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">Modelos de Datos</h5>
+                    <div class="table-responsive shadow-sm rounded-3">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="bg-teal text-white">
+                                <tr>
+                                    <th>Categoría</th>
+                                    <th>Características Principales</th>
+                                    <th>Casos de Uso</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Relacionales (SQL)</strong></td>
+                                    <td>Uso de tablas, filas y relaciones estrictas mediante llaves primarias/foráneas.</td>
+                                    <td>Sistemas bancarios, ERPs, Inventarios.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>No Relacionales (NoSQL)</strong></td>
+                                    <td>Almacenamiento en documentos JSON, grafos o pares clave-valor. Muy escalables.</td>
+                                    <td>Redes sociales, Big Data, carritos de compra.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="mt-3 small text-muted"><strong>Dato técnico:</strong> El uso de APIs para bases de datos (como Firebase de Google) permite sincronización en tiempo real entre múltiples clientes sin necesidad de refrescar la página.</p>
+                </div>
+
+                <div id="plataformas-online" class="mb-5 pb-4">
+                    <h2 class="fw-bold text-dark-green mb-4 border-bottom pb-2">4. Plataformas On-Line (SaaS y Cloud Computing)</h2>
+                    <p>El concepto de "Plataforma On-Line" se refiere al modelo <strong>Software as a Service (SaaS)</strong>. En lugar de comprar una licencia e instalar un ejecutable, el usuario consume el servicio a través del protocolo HTTP.</p>
+                    
+                    <div class="text-center my-4">
+                        <img src="../assets/img/ModeloSAAS.png" class="img-fluid position-relative z-index-1 animate-float" alt="Concepto de SaaS y Cloud" style="max-width: 400px;">
+                        <small class="text-muted d-block mt-2">Figura 4. Concepto de Software as a Service</small>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">Ventajas del Modelo de Plataforma:</h5>
+                    <ol class="list-group list-group-flush mb-4">
+                        <li class="list-group-item"><strong>Ubicuidad:</strong> Acceso desde cualquier dispositivo con conexión.</li>
+                        <li><strong>Actualizaciones Continuas:</strong> El proveedor mejora el sistema sin que el usuario tenga que hacer nada.</li>
+                        <li><strong>Interconectividad:</strong> Estas plataformas ofrecen <em>Webhooks</em> para avisar a otros sistemas cuando ocurre un evento (ej. "se ha recibido un pago").</li>
+                    </ol>
+                    <p>Ejemplos cruciales para ingenieros son plataformas como <strong>GitHub</strong> (gestión de código) o <strong>Slack</strong> (comunicación corporativa).</p>
+                </div>
+
+                <div id="streaming" class="mb-5 pb-4">
+                    <h2 class="fw-bold text-dark-green mb-4 border-bottom pb-2">5. Sistemas de Streaming: Consumo Continuo</h2>
+                    <p>El streaming no es una descarga de archivos tradicional. Es un flujo de datos que se procesa y se muestra al usuario mientras el resto del archivo sigue viajando por la red.</p>
+                    
+                    <div class="text-center my-4">
+                        <img src="../assets/img/Streaming.webp" class="img-fluid position-relative z-index-1 animate-float" alt="¿Qué es el streaming por internet?" style="max-width: 400px;">
+                        <small class="text-muted d-block mt-2">Figura 5. ¿Qué es el streaming por internet?</small>
+                    </div>
+
+                    <div class="row mt-4">
+                        <div class="col-md-6 border-end">
+                            <h6 class="fw-bold text-teal">Streaming On-Demand</h6>
+                            <p class="small">Contenido pre-grabado almacenado en servidores. El usuario decide cuándo empezar a verlo (Netflix, Spotify, YouTube).</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold text-teal">Live Streaming</h6>
+                            <p class="small">Transmisión en tiempo real. La latencia es el factor crítico. Se usan protocolos específicos como <strong>RTMP</strong> o <strong>WebRTC</strong> (Twitch, Zoom).</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 p-4 border-start border-4 border-teal bg-light">
+                        <h6 class="fw-bold">El Papel de las CDNs (Content Delivery Networks)</h6>
+                        <p class="mb-0">Para que el streaming funcione sin cortes, las plataformas usan redes de distribución de contenido. Si estás en México, el video no viaja desde California, sino desde un servidor espejo en una ciudad cercana, reduciendo el tiempo de carga drásticamente.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="wave-divider wave-flip">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+
+<section class="py-5 bg-white">
+    <div class="container" id="proyectos-practicos">
+        <div class="text-center mb-5">
+            <h2 class="display-6 fw-bold">Proyectos Prácticos</h2>
+            <p class="text-muted">Evidencias de implementación</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="position-relative">
+                        <img src="../assets/img/geolocalizacion.jpg" class="card-img-top" alt="Vista previa del proyecto" style="height: 200px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body p-4 text-center">
+                        <h5 class="fw-bold text-dark-green mb-3">APIs de geolocalización</h5>
+                        <p class="small text-muted mb-4">
+                            Desarrollo de un sitio web que muestra tu ubicación en un mapa interactivo usando APIs de geolocalización: Geolocation, Leaflet y Nominatim</li>
+                        </p>
+                        
+                        <a href="https://cristianavendano-code.github.io/Geolocalizacion/index.html" class="btn btn-dark px-4 py-2 rounded-pill">
+                            <i class="bi bi-eye-fill me-2"></i>Ver Proyecto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div id="footer-container"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="../assets/js/layout.js"></script>
+<script>
+    // Inicialización para Unidad 2
+    renderLayout('../', 'unidad2');
+</script>
+
+</body>
+</html>
