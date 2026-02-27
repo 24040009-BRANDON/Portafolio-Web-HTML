@@ -4,23 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unidad 3: Desarrollo de API - Portafolio</title>
-    
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-    
     <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
 
 <div id="navbar-container"></div>
 
-<div class="breadcrumb-section py-2" style="background-color: #f4f7f6; border-bottom: 1px solid #e1e4e8;">
+<!-- Breadcrumb -->
+<div class="breadcrumb-section py-2">
     <div class="container">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
                 <li class="breadcrumb-item">
-                    <a href="../index.html" style="color: var(--teal-primary); text-decoration: none; font-weight: 500;">
+                    <a href="../index.html" class="text-teal fw-medium">
                         <i class="bi bi-house-door-fill me-1"></i>Inicio
                     </a>
                 </li>
@@ -30,21 +30,48 @@
     </div>
 </div>
 
-<section class="unit-header unit-header-3 position-relative" style="padding-top: 4rem; padding-bottom: 4rem;">
+<!-- ══════════════════════ HERO ══════════════════════ -->
+<section class="unit-header u3-hero">
+    <div class="u3-hero__decor-circle-top"></div>
+    <div class="u3-hero__decor-circle-bottom"></div>
+
     <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-8 z-index-2">
-                <div class="badge-custom mb-3 bg-teal-lighter text-dark-green fw-bold">
-                    <i class="bi bi-code-square me-2"></i> Unidad 03
-                </div>
-                <h1 class="display-4 fw-bold text-white mb-3">Desarrollo de API</h1>
-                <p class="lead text-white-50 mb-0" style="max-width: 90%;">
-                    Construcción avanzada de endpoints, manejo de autenticación, validación de datos y conexión con bases de datos.
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-7">
+                <span class="u3-hero__badge">
+                    <i class="bi bi-code-square"></i> Unidad 3
+                </span>
+                <h1 class="display-3 fw-bold u3-hero__title">
+                    Desarrollo de <span>una API</span>
+                </h1>
+                <p class="u3-hero__lead">
+                    Identificación de frameworks y el proceso metodológico para construir
+                    Interfaces de Programación de Aplicaciones robustas, seguras y escalables.
                 </p>
+                <div class="u3-hero__stats">
+                    <div class="u3-stat-pill">
+                        <div class="u3-stat-pill__value">8</div>
+                        <div class="u3-stat-pill__label">Temas</div>
+                    </div>
+                    <div class="u3-stat-pill">
+                        <div class="u3-stat-pill__value">REST</div>
+                        <div class="u3-stat-pill__label">Arquitectura</div>
+                    </div>
+                    <div class="u3-stat-pill">
+                        <div class="u3-stat-pill__value">PHP</div>
+                        <div class="u3-stat-pill__label">+ MySQL</div>
+                    </div>
+                </div>
             </div>
-            <div class="col-lg-4 text-center d-none d-lg-block">
-                <div class="unit-number-large" style="opacity: 0.1;">03</div>
+
+            <div class="col-lg-5 text-center">
+                <div class="u3-hero__img-wrap">
+                    <img src="../assets/img/how_an_api_works.png" alt="Diagrama de cómo funciona una API" class="img-fluid">
+                </div>
+                <p class="u3-img-caption">Diagrama: ciclo de petición y respuesta en una API REST</p>
             </div>
+
         </div>
     </div>
 </section>
@@ -55,27 +82,576 @@
     </svg>
 </div>
 
-<section class="py-5" style="min-height: 50vh;">
+<!-- ══════════════════════ MAIN CONTENT ══════════════════════ -->
+<section class="research-section py-5">
     <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8 text-center">
-                <div class="p-5 bg-white rounded-4 shadow-sm border">
-                    <div class="mb-4">
-                        <div class="d-inline-flex align-items-center justify-content-center bg-light rounded-circle" style="width: 100px; height: 100px;">
-                            <i class="bi bi-tools text-teal display-4"></i>
+        <div class="row">
+
+            <!-- ── Sidebar TOC ── -->
+            <div class="col-lg-3 d-none d-lg-block">
+                <nav class="u3-toc">
+                    <h6 class="u3-toc__title">Contenido</h6>
+                    <ul class="nav flex-column">
+                        <li><a class="nav-link" href="#s1-api">1. ¿Qué es una API?</a></li>
+                        <li><a class="nav-link" href="#s2-http">2. Métodos HTTP</a></li>
+                        <li><a class="nav-link" href="#s3-frameworks">3. Frameworks</a></li>
+                        <li><a class="nav-link" href="#s4-proceso">4. Proceso de Desarrollo</a></li>
+                        <li><a class="nav-link" href="#s5-seguridad">5. Seguridad</a></li>
+                        <li><a class="nav-link" href="#s6-codigo">6. Buenas Prácticas (PHP)</a></li>
+                        <li><a class="nav-link" href="#s7-estados">7. Códigos de Estado</a></li>
+                        <li><a class="nav-link" href="#s8-proyectos">8. Proyecto Práctico</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- ── Body ── -->
+            <div class="col-lg-9 ps-lg-5">
+
+                <!-- ─────────────────────────────────────
+                     1. QUÉ ES UNA API
+                ───────────────────────────────────── -->
+                <div id="s1-api" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">1. La Interfaz de Programación de Aplicaciones (API)</h2>
+
+                    <div class="row align-items-center g-4 mb-4">
+                        <div class="col-md-7">
+                            <p>Una <strong>API (Application Programming Interface)</strong> es un conjunto de reglas y definiciones que permite a distintas aplicaciones comunicarse entre sí. Actúa como un <em>contrato</em> entre el proveedor de un servicio y quienes lo consumen.</p>
+                            <p>En el contexto web, las <strong>RESTful APIs</strong> son el estándar dominante. Funcionan sobre HTTP usando verbos (GET, POST, PUT, DELETE) para operar sobre recursos identificados por URLs.</p>
+                            <div class="u3-highlight-box">
+                                <h6 class="fw-bold mb-1">
+                                    <i class="bi bi-lightbulb-fill text-warning me-2"></i>Analogía del restaurante
+                                </h6>
+                                <p class="small text-muted mb-0">
+                                    El <strong>cliente</strong> (front-end) hace el pedido → el <strong>mesero</strong> (API) lo lleva a la cocina → la <strong>cocina</strong> (base de datos) prepara la respuesta → el mesero regresa con el <strong>platillo</strong> (JSON).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="u3-hero__img-wrap">
+                                <img src="../assets/img/Cloud-Stack.png" alt="Capas de un cloud stack que expone APIs" class="img-fluid">
+                            </div>
+                            <p class="u3-img-caption text-muted">Capas de un stack en la nube que expone APIs</p>
                         </div>
                     </div>
-                    <h2 class="fw-bold text-dark-green mb-3">Contenido Próximamente</h2>
-                    <p class="text-muted lead mb-4">
-                        Estamos preparando los ejemplos de código y guías paso a paso para la <strong>Unidad 3</strong>. 
-                        Muy pronto podrás ver cómo estructurar una API profesional.
-                    </p>
-                    <a href="../index.html" class="btn btn-primary rounded-pill px-4">
-                        <i class="bi bi-arrow-left me-2"></i> Volver al Inicio
-                    </a>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="u3-info-box u3-info-box--green">
+                                <h6 class="fw-bold u3-info-box__title">
+                                    <i class="bi bi-file-earmark-code me-2"></i>Formato JSON
+                                </h6>
+                                <p class="small text-muted mb-0">JavaScript Object Notation es el estándar para intercambio de datos en APIs. Es ligero, legible y soportado nativamente por PHP, Python, JavaScript y casi cualquier lenguaje moderno.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="u3-info-box u3-info-box--blue">
+                                <h6 class="fw-bold u3-info-box__title">
+                                    <i class="bi bi-diagram-3 me-2"></i>REST vs SOAP
+                                </h6>
+                                <p class="small text-muted mb-0">REST usa JSON sobre HTTP y es <em>stateless</em>. SOAP usa XML y es más verboso. Para aplicaciones web modernas, REST es la elección preferida por su simplicidad y rendimiento superior.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     2. MÉTODOS HTTP
+                ───────────────────────────────────── -->
+                <div id="s2-http" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">2. Métodos HTTP (Verbos REST)</h2>
+                    <p class="text-muted mb-4">Cada operación sobre un recurso se mapea a un verbo HTTP. Este es el corazón del diseño RESTful:</p>
+
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="u3-method-card u3-method-card--get card">
+                                <div class="u3-method-card__header">
+                                    <span class="badge u3-badge-get px-2 py-1 fw-bold">GET</span>
+                                    <span class="fw-semibold small">Leer / Consultar</span>
+                                </div>
+                                <p class="small text-muted mb-1">Obtiene datos del servidor sin modificar ningún recurso. Operación idempotente y segura.</p>
+                                <code class="small">GET /api/usuarios → [ {...}, {...} ]</code>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="u3-method-card u3-method-card--post card">
+                                <div class="u3-method-card__header">
+                                    <span class="badge u3-badge-post px-2 py-1 fw-bold">POST</span>
+                                    <span class="fw-semibold small">Crear</span>
+                                </div>
+                                <p class="small text-muted mb-1">Envía datos para crear un nuevo recurso en el servidor. Retorna 201 Created.</p>
+                                <code class="small">POST /api/usuarios &#123; nombre, email &#125;</code>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="u3-method-card u3-method-card--put card">
+                                <div class="u3-method-card__header">
+                                    <span class="badge u3-badge-put px-2 py-1 fw-bold">PUT</span>
+                                    <span class="fw-semibold small">Actualizar</span>
+                                </div>
+                                <p class="small text-muted mb-1">Reemplaza un recurso existente con datos completos. Requiere el ID del recurso.</p>
+                                <code class="small">PUT /api/usuarios/5 &#123; nombre, email &#125;</code>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="u3-method-card u3-method-card--delete card">
+                                <div class="u3-method-card__header">
+                                    <span class="badge u3-badge-delete px-2 py-1 fw-bold">DELETE</span>
+                                    <span class="fw-semibold small">Eliminar</span>
+                                </div>
+                                <p class="small text-muted mb-1">Elimina el recurso especificado. Retorna 200 OK o 204 No Content.</p>
+                                <code class="small">DELETE /api/usuarios/5</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     3. FRAMEWORKS
+                ───────────────────────────────────── -->
+                <div id="s3-frameworks" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">3. Frameworks para el Desarrollo de APIs</h2>
+                    <p class="mb-4">Un <strong>Framework</strong> provee estructura base, librerías y convenciones para no reinventar la rueda. Gestiona enrutamiento HTTP, seguridad, validación y conexión a bases de datos de forma eficiente.</p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <div class="u3-fw-card">
+                                <div class="u3-fw-card__header u3-fw-card__header--php">
+                                    <i class="bi bi-filetype-php fs-5"></i> PHP
+                                </div>
+                                <div class="u3-fw-card__body">
+                                    <ul class="list-unstyled small mb-2">
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">Laravel</span> Full-stack + Eloquent ORM</li>
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">Lumen</span> Versión micro de Laravel</li>
+                                        <li><span class="badge bg-secondary me-1">Slim</span> Micro-framework liviano</li>
+                                    </ul>
+                                    <p class="small text-muted mb-0">Ideal para XAMPP/LAMP. Gran comunidad y documentación.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="u3-fw-card">
+                                <div class="u3-fw-card__header u3-fw-card__header--js">
+                                    <i class="bi bi-filetype-js fs-5"></i> JavaScript
+                                </div>
+                                <div class="u3-fw-card__body">
+                                    <ul class="list-unstyled small mb-2">
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">Express.js</span> Minimalista y rápido</li>
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">NestJS</span> Arquitectura empresarial</li>
+                                        <li><span class="badge bg-secondary me-1">Fastify</span> Alto rendimiento</li>
+                                    </ul>
+                                    <p class="small text-muted mb-0">Basado en Node.js. Asíncrono e ideal si el equipo domina JS.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="u3-fw-card">
+                                <div class="u3-fw-card__header u3-fw-card__header--python">
+                                    <i class="bi bi-filetype-py fs-5"></i> Python
+                                </div>
+                                <div class="u3-fw-card__body">
+                                    <ul class="list-unstyled small mb-2">
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">FastAPI</span> Auto-doc OpenAPI</li>
+                                        <li class="mb-2"><span class="badge bg-secondary me-1">Django REST</span> Maduro y completo</li>
+                                        <li><span class="badge bg-secondary me-1">Flask</span> Micro-framework sencillo</li>
+                                    </ul>
+                                    <p class="small text-muted mb-0">Integración natural con IA y análisis de datos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive shadow-sm rounded-3">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="bg-teal text-white">
+                                <tr>
+                                    <th>Lenguaje</th>
+                                    <th>Framework recomendado</th>
+                                    <th>Curva de aprendizaje</th>
+                                    <th>Rendimiento</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>PHP</strong></td>
+                                    <td>Laravel / Slim</td>
+                                    <td><span class="badge bg-success">Baja-Media</span></td>
+                                    <td>★★★☆☆</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>JavaScript</strong></td>
+                                    <td>Express / NestJS</td>
+                                    <td><span class="badge bg-warning text-dark">Media</span></td>
+                                    <td>★★★★☆</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Python</strong></td>
+                                    <td>FastAPI</td>
+                                    <td><span class="badge bg-success">Baja</span></td>
+                                    <td>★★★★★</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     4. PROCESO DE DESARROLLO
+                ───────────────────────────────────── -->
+                <div id="s4-proceso" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">4. Proceso de Desarrollo de una API</h2>
+                    <p class="mb-4">Desarrollar una API requiere un enfoque metódico para garantizar escalabilidad, mantenibilidad y facilidad de consumo.</p>
+
+                    <div class="u3-timeline">
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-pencil-square"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">1</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Diseño y Planificación</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Definir los <em>endpoints</em> (ej. <code>GET /usuarios</code>, <code>POST /productos</code>), el diseño de la base de datos y la especificación de respuestas JSON. Documentar con OpenAPI/Swagger si es posible.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-database"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">2</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Configuración del Entorno</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Instalar XAMPP/LAMP, crear la base de datos MySQL, configurar la conexión con PDO y establecer los <em>headers</em> CORS para permitir peticiones desde el front-end.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-code-slash"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">3</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Desarrollo de Controladores y Modelos</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Programar los <strong>Controladores</strong> (lógica de negocio) y los <strong>Modelos</strong> (interacción con la BD). Usar consultas preparadas con PDO para prevenir inyecciones SQL. Organizar por capas: router → controlador → modelo → BD.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-shield-check"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">4</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Seguridad y Manejo de Errores</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Implementar autenticación con <strong>JWT</strong> o tokens. Validar y sanitizar todos los datos de entrada. Devolver siempre códigos HTTP correctos (200, 201, 400, 404, 500) con mensajes descriptivos en JSON.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-bug-fill"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">5</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Pruebas (Testing)</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Usar <strong>Postman</strong> o <strong>Thunder Client</strong> para simular peticiones GET/POST/PUT/DELETE. Verificar que el JSON sea correcto y que los códigos de estado sean apropiados antes de conectar el front-end.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-timeline__item">
+                            <div class="u3-timeline__dot"><i class="bi bi-cloud-upload"></i></div>
+                            <div class="u3-timeline__card card">
+                                <div class="u3-timeline__step-header">
+                                    <div class="u3-timeline__step">6</div>
+                                    <h6 class="fw-bold mb-0 text-teal">Despliegue y Documentación</h6>
+                                </div>
+                                <p class="small text-muted mb-0">Subir a un servidor de producción, configurar variables de entorno y generar documentación con Swagger / Postman Collections para que otros desarrolladores puedan consumir la API fácilmente.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     5. SEGURIDAD
+                ───────────────────────────────────── -->
+                <div id="s5-seguridad" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">5. Seguridad en APIs</h2>
+                    <p class="mb-4">La seguridad no es opcional. Una API expuesta en internet está constantemente bajo amenaza. Estas son las medidas fundamentales:</p>
+
+                    <div class="u3-security-grid">
+                        <div class="u3-security-item">
+                            <div class="u3-security-icon u3-security-icon--green">
+                                <i class="bi bi-key-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1 small">Autenticación con JWT</h6>
+                                <p class="small text-muted mb-0">JSON Web Tokens firman criptográficamente la identidad del usuario. El cliente envía el token en el header <code>Authorization: Bearer &lt;token&gt;</code>.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-security-item">
+                            <div class="u3-security-icon u3-security-icon--blue">
+                                <i class="bi bi-shield-lock-fill fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1 small">Prevención SQL Injection</h6>
+                                <p class="small text-muted mb-0">Usar siempre consultas preparadas con PDO o el ORM del framework. Nunca concatenar datos del usuario directamente en la query SQL.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-security-item">
+                            <div class="u3-security-icon u3-security-icon--yellow">
+                                <i class="bi bi-globe-americas fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1 small">Configuración de CORS</h6>
+                                <p class="small text-muted mb-0">Configurar <code>Access-Control-Allow-Origin</code> para restringir qué dominios pueden consumir tu API. En producción, nunca usar el comodín <code>*</code>.</p>
+                            </div>
+                        </div>
+
+                        <div class="u3-security-item">
+                            <div class="u3-security-icon u3-security-icon--pink">
+                                <i class="bi bi-speedometer2 fs-5"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1 small">Rate Limiting</h6>
+                                <p class="small text-muted mb-0">Limitar peticiones por IP para prevenir fuerza bruta y DDoS. Retornar <code>429 Too Many Requests</code> cuando se supere el límite configurado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="u3-insight-card">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="fw-bold mb-2">
+                                    <i class="bi bi-lock-fill u3-insight-card__title"></i>
+                                    HTTPS es obligatorio en producción
+                                </h5>
+                                <p class="u3-insight-card__text">Toda comunicación con tu API debe ir cifrada mediante TLS/SSL. Transmitir tokens o datos sensibles por HTTP plano es una vulnerabilidad crítica. Los servicios modernos ofrecen certificados SSL gratuitos con Let's Encrypt.</p>
+                            </div>
+                            <div class="col-md-4 text-center mt-3 mt-md-0">
+                                <i class="bi bi-shield-fill-check u3-insight-card__icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     6. CÓDIGO PHP
+                ───────────────────────────────────── -->
+                <div id="s6-codigo" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">6. Buenas Prácticas de Código (PHP + PDO)</h2>
+                    <p>Ejemplo completo de los endpoints más comunes: <strong>GET</strong>, <strong>POST</strong> y consumo desde el front-end con la Fetch API.</p>
+
+                    <!-- GET -->
+                    <div class="u3-code-block mt-3">
+                        <div class="u3-code-block__header">
+                            <span class="u3-code-block__dot u3-code-block__dot--red"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--yellow"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--green"></span>
+                            <span class="u3-code-block__label">
+                                api/usuarios/get.php &mdash;
+                                <span class="badge u3-badge-get ms-1">GET</span>
+                            </span>
+                        </div>
+                        <pre><code>&lt;?php
+// 1. Headers: tipo de contenido y permisos CORS
+header("Access-Control-Allow-Origin: *");
+header("Content-Type: application/json; charset=UTF-8");
+
+// 2. Conexion segura a MySQL con PDO
+$host = "localhost";
+$dbname = "portafolio_db";
+
+try {
+    $conn = new PDO("mysql:host=$host;dbname=$dbname", "root", "");
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    // 3. Consulta preparada — previene SQL Injection
+    $stmt = $conn->prepare("SELECT id, nombre, email FROM usuarios ORDER BY id DESC");
+    $stmt->execute();
+    $usuarios = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    // 4. Respuesta JSON estructurada
+    http_response_code(200);
+    echo json_encode([
+        "status" => "success",
+        "total"  => count($usuarios),
+        "data"   => $usuarios
+    ]);
+
+} catch (PDOException $e) {
+    http_response_code(500);
+    echo json_encode(["status" => "error", "message" => $e->getMessage()]);
+}
+?&gt;</code></pre>
+                    </div>
+
+                    <!-- POST -->
+                    <div class="u3-code-block">
+                        <div class="u3-code-block__header">
+                            <span class="u3-code-block__dot u3-code-block__dot--red"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--yellow"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--green"></span>
+                            <span class="u3-code-block__label">
+                                api/usuarios/create.php &mdash;
+                                <span class="badge u3-badge-post ms-1">POST</span>
+                            </span>
+                        </div>
+                        <pre><code>&lt;?php
+header("Access-Control-Allow-Origin: *");
+header("Content-Type: application/json; charset=UTF-8");
+
+// Leer el cuerpo JSON de la peticion
+$data = json_decode(file_get_contents("php://input"), true);
+
+// Validar campos requeridos antes de tocar la BD
+if (empty($data["nombre"]) || empty($data["email"])) {
+    http_response_code(400);
+    echo json_encode(["status" => "error", "message" => "Campos requeridos faltantes"]);
+    exit;
+}
+
+try {
+    $conn = new PDO("mysql:host=localhost;dbname=portafolio_db", "root", "");
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+    // Insercion con parametros vinculados — previene SQL Injection
+    $stmt = $conn->prepare(
+        "INSERT INTO usuarios (nombre, email, created_at) VALUES (:nombre, :email, NOW())"
+    );
+    $stmt->bindParam(":nombre", $data["nombre"]);
+    $stmt->bindParam(":email",  $data["email"]);
+    $stmt->execute();
+
+    http_response_code(201); // 201 Created
+    echo json_encode([
+        "status"  => "success",
+        "message" => "Usuario creado correctamente",
+        "id"      => $conn->lastInsertId()
+    ]);
+
+} catch (PDOException $e) {
+    http_response_code(500);
+    echo json_encode(["status" => "error", "message" => $e->getMessage()]);
+}
+?&gt;</code></pre>
+                    </div>
+
+                    <!-- Fetch API -->
+                    <div class="u3-code-block">
+                        <div class="u3-code-block__header">
+                            <span class="u3-code-block__dot u3-code-block__dot--red"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--yellow"></span>
+                            <span class="u3-code-block__dot u3-code-block__dot--green"></span>
+                            <span class="u3-code-block__label">frontend/main.js &mdash; Consumir la API con Fetch</span>
+                        </div>
+                        <pre><code>// ── Obtener usuarios (GET) ──────────────────────────────────────
+async function obtenerUsuarios() {
+    const response = await fetch("http://localhost/api/usuarios/get.php");
+    const result   = await response.json();
+
+    if (result.status === "success") {
+        console.log(`${result.total} usuarios encontrados:`, result.data);
+    }
+}
+
+// ── Crear usuario (POST) ─────────────────────────────────────────
+async function crearUsuario(nombre, email) {
+    const response = await fetch("http://localhost/api/usuarios/create.php", {
+        method:  "POST",
+        headers: { "Content-Type": "application/json" },
+        body:    JSON.stringify({ nombre, email })
+    });
+    const result = await response.json();
+    console.log(result.message, "— ID:", result.id);
+}
+
+obtenerUsuarios();
+crearUsuario("Ana Garcia", "ana@email.com");</code></pre>
+                    </div>
+                </div>
+
+                <!-- ─────────────────────────────────────
+                     7. CÓDIGOS DE ESTADO HTTP
+                ───────────────────────────────────── -->
+                <div id="s7-estados" class="mb-5 pb-2">
+                    <h2 class="fw-bold u3-section-title">7. Códigos de Estado HTTP</h2>
+                    <p class="mb-3">Una API bien diseñada siempre devuelve el código HTTP correcto. Estos son los más importantes:</p>
+
+                    <div class="table-responsive shadow-sm rounded-3">
+                        <table class="table table-bordered align-middle mb-0 small u3-status-table">
+                            <thead>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Nombre</th>
+                                    <th>Cuándo usarlo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="u3-status--2xx"><td><code>200</code></td><td>OK</td><td>Petición exitosa (GET, PUT, DELETE)</td></tr>
+                                <tr class="u3-status--2xx"><td><code>201</code></td><td>Created</td><td>Recurso creado exitosamente (POST)</td></tr>
+                                <tr class="u3-status--2xx"><td><code>204</code></td><td>No Content</td><td>Éxito sin contenido en la respuesta</td></tr>
+                                <tr class="u3-status--4xx"><td><code>400</code></td><td>Bad Request</td><td>Datos enviados con formato incorrecto</td></tr>
+                                <tr class="u3-status--4xx"><td><code>401</code></td><td>Unauthorized</td><td>No autenticado, falta el token JWT</td></tr>
+                                <tr class="u3-status--4xx"><td><code>403</code></td><td>Forbidden</td><td>Autenticado pero sin permisos suficientes</td></tr>
+                                <tr class="u3-status--4xx"><td><code>404</code></td><td>Not Found</td><td>El recurso solicitado no existe</td></tr>
+                                <tr class="u3-status--4xx"><td><code>429</code></td><td>Too Many Requests</td><td>Límite de peticiones superado (rate limit)</td></tr>
+                                <tr class="u3-status--5xx"><td><code>500</code></td><td>Internal Server Error</td><td>Error inesperado del servidor</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div><!-- /col-lg-9 -->
+        </div><!-- /row -->
+    </div>
+</section>
+
+<div class="wave-divider wave-flip">
+    <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+
+<!-- ══════════════════════════════════════════════
+     8. PROYECTOS PRÁCTICOS
+══════════════════════════════════════════════ -->
+<section class="py-5 bg-white" id="s8-proyectos">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="badge bg-teal px-3 py-2 mb-3">Laboratorio</span>
+            <h2 class="display-6 fw-bold text-dark-green">Proyectos Prácticos</h2>
+            <p class="text-muted">Aplicación real de los conceptos de la Unidad 3</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Aquí van los proyectos personales -->
+        </div>
+
+        <!-- Barra de herramientas -->
+        <div class="u3-tools-bar">
+            <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                    <h5 class="fw-bold mb-2 text-dark-green">
+                        <i class="bi bi-lightning-fill text-warning me-2"></i>Herramientas recomendadas para esta unidad
+                    </h5>
+                    <div class="d-flex flex-wrap gap-2 mt-2">
+                        <span class="u3-tool-badge"><i class="bi bi-app u3-tool-icon--xampp"></i> XAMPP</span>
+                        <span class="u3-tool-badge"><i class="bi bi-database u3-tool-icon--phpmyadmin"></i> PHPMyAdmin</span>
+                        <span class="u3-tool-badge"><i class="bi bi-send u3-tool-icon--postman"></i> Postman</span>
+                        <span class="u3-tool-badge"><i class="bi bi-code-square u3-tool-icon--vscode"></i> VS Code</span>
+                        <span class="u3-tool-badge"><i class="bi bi-github"></i> GitHub</span>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-tools u3-tools-icon"></i>
                 </div>
             </div>
         </div>
+
     </div>
 </section>
 
